@@ -27,6 +27,7 @@ export default function App() {
         <Route path="/case-studies/gupta-homeopathic-skin-clinic" element={<GuptaClinicCaseStudy />} />
         <Route path="/case-studies/world-focus-archive-modernization" element={<WorldFocusCaseStudy />} />
         <Route path="/about" element={<About />} />
+              <Route path="/guides/delhi-ncr-medical-clinic-seo-geo-2026" element={<DelhiNcrMedicalSeoGuide2026 />} />
       </Routes>
       <Footer />
     </Router>
