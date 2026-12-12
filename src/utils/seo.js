@@ -1,74 +1,51 @@
 /**
  * SEO utility to update document title and meta description
  */
+export function updatePageMetadata(title, description) {
+  document.title = title
+  const metaDescription = document.querySelector('meta[name="description"]')
+  if (metaDescription) {
+    metaDescription.setAttribute('content', description)
+  } else {
+    const meta = document.createElement('meta')
+    meta.name = 'description'
+    meta.content = description
+    document.head.appendChild(meta)
+  }
+  window.scrollTo(0, 0)
+}
+
 export const pageMetadata = {
   home: {
-    title: 'Digitech Search Labs - Advanced SEO Solutions for Medical Clinics & Digital Archives',
-    description: 'Specialized SEO services for medical clinics, Google Maps ranking, digital archives, and generative search engine optimization.',
-    keywords: 'SEO, medical clinic SEO, Google Maps ranking, digital archive optimization, generative search',
+    title: 'Digitech Search Labs | SEO, 3-Pack, Archive Digitization & AI Visibility',
+    description: 'Ultra-specialized SEO agency for medical clinics, local 3-Pack, archive digitization, and generative AI visibility. Serving Delhi-NCR since 1997.',
   },
   medicalClinicSEO: {
-    title: 'Medical Clinic SEO Services | Digitech Search Labs',
-    description: 'Expert SEO strategies for healthcare providers. Increase patient visibility, local search rankings, and online presence for medical clinics.',
-    keywords: 'medical clinic SEO, healthcare SEO, patient acquisition, local medical search, clinic visibility',
+    title: 'Medical Clinic SEO & Google Maps 3-Pack | Digitech Search Labs',
+    description: 'Dominate Google Maps for doctors and clinics. Medical Business schema, sub-second mobile speed, WhatsApp patient inquiries, and local SEO excellence.',
   },
-  googleMaps3Pack: {
-    title: 'Google Maps 3-Pack SEO | Local Business Ranking Services',
-    description: 'Dominate local search with our Google Maps 3-Pack optimization. Get your business ranked in the Google Local Pack.',
-    keywords: 'Google Maps ranking, local pack SEO, local business visibility, Google Business Profile',
+  googleMaps3PackSEO: {
+    title: 'Google Maps 3-Pack SEO | Local Catchment Radius Expansion | Delhi-NCR',
+    description: 'Expand your local catchment radius across Delhi-NCR. Citation cleanup, NAP consistency, review attribution, and Maps dominance for service businesses.',
   },
-  archiveDigitization: {
-    title: 'Archive Digitization & Digital Repository SEO | Digitech Search Labs',
-    description: 'Optimize digital archives for search discovery. Make historical content and scholarly articles discoverable through semantic search.',
-    keywords: 'archive digitization, digital repository, scholarly indexing, full-text search, archival SEO',
+  archiveDigitizationSEO: {
+    title: 'Archive Digitization & Publishing SEO | Scholarly Article Indexing',
+    description: 'Transform decades of legacy archives into searchable, bilingual (Hindi & English) platforms. Institutional, journal, and archive digitization with granular article access.',
   },
-  generativeEngine: {
-    title: 'Generative Search Engine Optimization (GenSEO) | Digitech Search Labs',
-    description: 'Optimize your content for AI-powered search engines and generative AI models. Ensure visibility across ChatGPT, Perplexity, and emerging search platforms.',
-    keywords: 'generative search, AI search optimization, LLM optimization, ChatGPT visibility, Perplexity ranking',
+  generativeEngineOptimization: {
+    title: 'Generative Engine Optimization (GEO) | ChatGPT, Perplexity, Google AI',
+    description: 'Get recommended by ChatGPT, Perplexity, and Google AI Overviews. AI Search Optimization for brands and clinics seeking AI-powered visibility.',
   },
-  guptaCase: {
-    title: 'Case Study: Gupta Computerised Homeopathic Clinic SEO Success',
-    description: 'How Digitech Search Labs helped Gupta Clinic achieve top search visibility for specialized homeopathic services in Mumbai.',
-    keywords: 'homeopathic clinic SEO, Gupta Clinic case study, medical practice marketing, local healthcare SEO',
+  guptaClinicCaseStudy: {
+    title: 'Gupta Computerised Homeopathic and Skin Clinic | 3-Pack Dominance Case Study',
+    description: 'How Gupta Computerised Homeopathic and Skin Clinic achieved 3-Pack dominance in Shakarpur (East Delhi) & Vaishali (Ghaziabad) with zero-error Medical Business schema and 93+ Core Web Vitals.',
   },
-  worldFocusCase: {
-    title: 'Case Study: World Focus Archive - Semantic Search & Scholarly Discovery',
-    description: 'Transforming a 100,000+ article historical archive into a discoverable knowledge platform through advanced SEO and semantic indexing.',
-    keywords: 'archive SEO, scholarly discovery, digital repository, full-text search, knowledge platform',
+  worldFocusCaseStudy: {
+    title: 'World Focus Archive Modernization | Bilingual Scholarly Publishing',
+    description: 'Digital transformation of World Focus (1980–2006 archives). Multi-decade indexing by author and issue, bilingual Hindi/English architecture, and structured ScholarlyArticle metadata for research discoverability.',
   },
   about: {
-    title: 'About Digitech Search Labs | Advanced SEO & Search Infrastructure',
-    description: 'Founded in 2026, Digitech Search Labs specializes in advanced SEO, semantic search, and making digital content discoverable across search engines.',
-    keywords: 'Digitech Search Labs, SEO agency, search infrastructure, digital discovery, semantic search',
+    title: 'About Digitech Search Labs | 24+ Years of SEO & Infrastructure',
+    description: 'Founded by Shailendra Gupta in Shakarpur, Delhi (Est. 1997). Building on enterprise IT infrastructure expertise to deliver search and AI visibility engineering.',
   },
-};
-
-export const updatePageMeta = (pageKey) => {
-  const meta = pageMetadata[pageKey];
-  if (!meta) return;
-
-  document.title = meta.title;
-  updateMetaTag('description', meta.description);
-  updateMetaTag('keywords', meta.keywords);
-  updateMetaTag('og:title', meta.title);
-  updateMetaTag('og:description', meta.description);
-};
-
-const updateMetaTag = (name, content) => {
-  let element = document.querySelector(`meta[name="${name}"]`) || 
-                document.querySelector(`meta[property="${name}"]`);
-  
-  if (element) {
-    element.setAttribute('content', content);
-  } else {
-    element = document.createElement('meta');
-    if (name.startsWith('og:')) {
-      element.setAttribute('property', name);
-    } else {
-      element.setAttribute('name', name);
-    }
-    element.setAttribute('content', content);
-    document.head.appendChild(element);
-  }
-};
+}

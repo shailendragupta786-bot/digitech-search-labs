@@ -1,80 +1,120 @@
-import { Link } from 'react-router-dom'
+import { Mail, Phone, MapPin, Linkedin, Github, Twitter } from 'lucide-react'
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear()
+
   return (
-    <footer className="bg-slate-900 text-slate-300 py-12">
-      <div className="max-w-6xl mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+    <footer className="bg-slate-950 border-t border-slate-800">
+      <div className="section-container py-12 md:py-16">
+        {/* Main Footer Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+          {/* Company Info */}
           <div>
-            <h4 className="text-white font-bold mb-4">Digitech Search Labs</h4>
-            <p className="text-slate-300 text-sm">Advanced SEO solutions for medical clinics, digital archives, local search, and generative search engines.</p>
+            <h3 className="text-white font-bold mb-4">Digitech Search Labs</h3>
+            <p className="text-slate-300 text-sm mb-4">
+              A specialized unit of Digitech Computers, Est. 1997 in Shakarpur, Delhi-110092.
+            </p>
+            <p className="text-slate-400 text-xs">
+              Transitioning enterprise IT infrastructure expertise into search and AI visibility engineering.
+            </p>
           </div>
+
+          {/* Services */}
           <div>
-            <h5 className="text-white font-bold mb-4">Services</h5>
-            <ul className="space-y-2 text-sm">
+            <h4 className="text-white font-semibold mb-4">Services</h4>
+            <ul className="space-y-2">
               <li>
-                <Link to="/services/medical-clinic-seo" className="text-slate-300 hover:text-slate-100 transition">
+                <a href="/services/medical-clinic-seo" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
                   Medical Clinic SEO
-                </Link>
+                </a>
               </li>
               <li>
-                <Link to="/services/google-maps-3pack" className="text-slate-300 hover:text-slate-100 transition">
+                <a href="/services/google-maps-3-pack-seo" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
                   Google Maps 3-Pack
-                </Link>
+                </a>
               </li>
               <li>
-                <Link to="/services/archive-digitization" className="text-slate-300 hover:text-slate-100 transition">
+                <a href="/services/archive-digitization-publishing-seo" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
                   Archive Digitization
-                </Link>
+                </a>
               </li>
               <li>
-                <Link to="/services/generative-engine-optimization" className="text-slate-300 hover:text-slate-100 transition">
+                <a href="/services/generative-engine-optimization" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
                   Generative Engine Optimization
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
+
+          {/* Case Studies */}
           <div>
-            <h5 className="text-white font-bold mb-4">Resources</h5>
-            <ul className="space-y-2 text-sm">
+            <h4 className="text-white font-semibold mb-4">Case Studies</h4>
+            <ul className="space-y-2">
               <li>
-                <Link to="/about" className="text-slate-300 hover:text-slate-100 transition">
+                <a href="/case-studies/gupta-homeopathic-skin-clinic" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
+                  Gupta Clinic 3-Pack
+                </a>
+              </li>
+              <li>
+                <a href="/case-studies/world-focus-archive-modernization" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
+                  World Focus Archive
+                </a>
+              </li>
+              <li>
+                <a href="/about" className="text-slate-300 hover:text-emerald-500 text-sm transition-colors">
                   About Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/case-studies/gupta-clinic" className="text-slate-300 hover:text-slate-100 transition">
-                  Case Studies
-                </Link>
-              </li>
-              <li>
-                <a href="/sitemap.xml" className="text-slate-300 hover:text-slate-100 transition">
-                  Sitemap
-                </a>
-              </li>
-              <li>
-                <a href="/llms.txt" className="text-slate-300 hover:text-slate-100 transition">
-                  AI Agent Index
                 </a>
               </li>
             </ul>
           </div>
+
+          {/* Contact */}
           <div>
-            <h5 className="text-white font-bold mb-4">Contact</h5>
-            <p className="text-slate-300 text-sm mb-2">
-              Email: <a href="mailto:hello@digitechsearchlabs.com" className="text-slate-300 hover:text-slate-100 transition">hello@digitechsearchlabs.com</a>
-            </p>
-            <p className="text-slate-300 text-sm">
-              Phone: <a href="tel:+919876543210" className="text-slate-300 hover:text-slate-100 transition">+91 98765 43210</a>
-            </p>
+            <h4 className="text-white font-semibold mb-4">Contact</h4>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3">
+                <Phone size={16} className="text-emerald-500 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm hover:text-emerald-500 transition-colors">
+                    <a href="tel:+918368889293">+91 8368889293</a>
+                  </p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <Mail size={16} className="text-emerald-500 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm hover:text-emerald-500 transition-colors">
+                    <a href="mailto:contact@digitechsearchlabs.com">contact@digitechsearchlabs.com</a>
+                  </p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <MapPin size={16} className="text-emerald-500 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm">Shakarpur, Delhi-110092</p>
+                </div>
+              </li>
+            </ul>
           </div>
         </div>
-        <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-slate-300 text-sm mb-4 md:mb-0">© 2026 Digitech Search Labs. All rights reserved.</p>
-          <div className="flex gap-6">
-            <a href="#" aria-label="LinkedIn" className="text-slate-300 hover:text-slate-100 transition">LinkedIn</a>
-            <a href="#" aria-label="Twitter" className="text-slate-300 hover:text-slate-100 transition">Twitter</a>
-            <a href="#" aria-label="GitHub" className="text-slate-300 hover:text-slate-100 transition">GitHub</a>
+
+        {/* Divider */}
+        <div className="border-t border-slate-800 py-8">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-slate-300 text-sm">
+              © {currentYear} Digitech Search Labs. All rights reserved.
+            </p>
+            <div className="flex gap-6">
+              <a href="#" className="text-slate-300 hover:text-emerald-500 transition-colors" aria-label="LinkedIn">
+                <Linkedin size={20} />
+              </a>
+              <a href="#" className="text-slate-300 hover:text-emerald-500 transition-colors" aria-label="Twitter">
+                <Twitter size={20} />
+              </a>
+              <a href="#" className="text-slate-300 hover:text-emerald-500 transition-colors" aria-label="GitHub">
+                <Github size={20} />
+              </a>
+            </div>
           </div>
         </div>
       </div>
