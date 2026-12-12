@@ -1,35 +1,34 @@
-import { useEffect, useState } from 'react'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
-import Hero from './components/Hero'
-import EngineeringAdvantage from './components/EngineeringAdvantage'
-import Disciplines from './components/Disciplines'
-import CaseStudy from './components/CaseStudy'
-import AuditForm from './components/AuditForm'
-import FloatingWhatsApp from './components/FloatingWhatsApp'
+import Footer from './components/Footer'
 import JsonLd from './components/JsonLd'
 
+// Pages
+import HomePage from './pages/HomePage'
+import MedicalClinicSEO from './pages/services/MedicalClinicSEO'
+import GoogleMaps3PackSEO from './pages/services/GoogleMaps3PackSEO'
+import ArchiveDigitizationSEO from './pages/services/ArchiveDigitizationSEO'
+import GenerativeEngineOptimization from './pages/services/GenerativeEngineOptimization'
+import GuptaClinicCaseStudy from './pages/case-studies/GuptaClinicCaseStudy'
+import WorldFocusCaseStudy from './pages/case-studies/WorldFocusCaseStudy'
+import About from './pages/About'
+
 export default function App() {
-  const [showForm, setShowForm] = useState(false)
-
-  const scrollToForm = () => {
-    setShowForm(true)
-    setTimeout(() => {
-      document.getElementById('audit-form')?.scrollIntoView({ behavior: 'smooth' })
-    }, 100)
-  }
-
   return (
-    <>
+    <Router>
       <JsonLd />
-      <Header onAuditClick={scrollToForm} />
-      <main>
-        <Hero onAuditClick={scrollToForm} />
-        <EngineeringAdvantage />
-        <Disciplines />
-        <CaseStudy />
-        <AuditForm id="audit-form" />
-      </main>
-      <FloatingWhatsApp />
-    </>
+      <Header />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/services/medical-clinic-seo" element={<MedicalClinicSEO />} />
+        <Route path="/services/google-maps-3-pack-seo" element={<GoogleMaps3PackSEO />} />
+        <Route path="/services/archive-digitization-publishing-seo" element={<ArchiveDigitizationSEO />} />
+        <Route path="/services/generative-engine-optimization" element={<GenerativeEngineOptimization />} />
+        <Route path="/case-studies/gupta-homeopathic-skin-clinic" element={<GuptaClinicCaseStudy />} />
+        <Route path="/case-studies/world-focus-archive-modernization" element={<WorldFocusCaseStudy />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+      <Footer />
+    </Router>
   )
 }
