@@ -37,15 +37,15 @@ export const pageMetadata = {
     description: 'Get recommended by ChatGPT, Perplexity, and Google AI Overviews. AI Search Optimization for brands and clinics seeking AI-powered visibility.',
   },
   guptaClinicCaseStudy: {
-    title: 'Gupta Homeopathic Skin Clinic | 3-Pack Dominance Case Study',
-    description: 'How Gupta Homeopathic Clinic achieved 3-Pack dominance in Shakarpur (East Delhi) & Vaishali (Ghaziabad) with zero-error Medical Business schema and 93+ Core Web Vitals.',
+    title: 'Gupta Computerised Homeopathic and Skin Clinic | 3-Pack Dominance Case Study',
+    description: 'How Gupta Computerised Homeopathic and Skin Clinic achieved 3-Pack dominance in Shakarpur (East Delhi) & Vaishali (Ghaziabad) with zero-error Medical Business schema and 93+ Core Web Vitals.',
   },
   worldFocusCaseStudy: {
     title: 'World Focus Archive Modernization | Bilingual Scholarly Publishing',
-    description: 'Digital transformation of World Focus (1980–2006 archives). Multi-decade indexing by author, bilingual article architecture, abstract previews, and granular access.',
+    description: 'Digital transformation of World Focus (1980–2006 archives). Multi-decade indexing by author and issue, bilingual Hindi/English architecture, and structured ScholarlyArticle metadata for research discoverability.',
   },
   about: {
     title: 'About Digitech Search Labs | 24+ Years of SEO & Infrastructure',
-    description: 'Founded by Shailendra Gupta in Shakarpur, Delhi (Est. 1997). Transitioning from enterprise IT to search and AI visibility engineering.',
+    description: 'Founded by Shailendra Gupta in Shakarpur, Delhi (Est. 1997). Building on enterprise IT infrastructure expertise to deliver search and AI visibility engineering.',
   },
 }

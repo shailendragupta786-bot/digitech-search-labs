@@ -11,10 +11,10 @@ export default function GuptaClinicCaseStudy() {
   const metrics = [
     { label: 'Months to 3-Pack', value: '4–6', icon: <MapPin size={24} /> },
     { label: 'Mobile Core Web Vitals', value: '93+', icon: <Zap size={24} /> },
-    { label: 'Monthly Organic Patients', value: '120–150', icon: <Users size={24} /> },
-    { label: 'Google Maps Review Rating', value: '4.8/5.0', icon: <Star size={24} /> },
-    { label: 'Patient Appointment Via WhatsApp', value: '35%', icon: <Award size={24} /> },
-    { label: 'Revenue Impact', value: '+₹25L/yr', icon: <TrendingUp size={24} /> },
+    { label: 'Google Maps Dominance', value: 'Top 3', icon: <Users size={24} /> },
+    { label: 'Zero-Error Schema', value: 'MedicalBusiness', icon: <Star size={24} /> },
+    { label: 'WhatsApp Integration', value: 'Live', icon: <Award size={24} /> },
+    { label: 'Citation Harmonization', value: '100%', icon: <TrendingUp size={24} /> },
   ]
 
   return (
@@ -23,13 +23,13 @@ export default function GuptaClinicCaseStudy() {
       <section className="section-container py-16 md:py-24">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Gupta Homeopathic Skin Clinic: 3-Pack Dominance Case Study
+            Gupta Computerised Homeopathic and Skin Clinic: 3-Pack Dominance Case Study
           </h1>
           <p className="text-xl text-slate-300 mb-4">
-            How Gupta Homeopathic achieved Google Maps 3-Pack dominance across two locations (Shakarpur, East Delhi & Vaishali, Ghaziabad) with zero-error Medical Business schema, sub-second mobile speed, and 93+ Core Web Vitals.
+            How Gupta Computerised Homeopathic and Skin Clinic achieved Google Maps 3-Pack dominance across two locations (Shakarpur, East Delhi & Vaishali, Ghaziabad) with zero-error Medical Business schema, sub-second mobile speed, and 93+ Core Web Vitals.
           </p>
           <p className="text-sm text-slate-400">
-            <strong>Client:</strong> Gupta Homeopathic Skin Clinic (Multi-location) | <strong>Timeline:</strong> 4–6 months to 3-pack | <strong>Service:</strong> Medical Clinic SEO, Schema, Mobile Optimization, Review Management
+            <strong>Client:</strong> Gupta Computerised Homeopathic and Skin Clinic (Multi-location) | <strong>Timeline:</strong> 4–6 months to 3-pack | <strong>Service:</strong> Medical Clinic SEO, Schema, Mobile Optimization, Review Management
           </p>
         </div>
       </section>

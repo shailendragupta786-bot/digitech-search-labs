@@ -10,11 +10,11 @@ export default function WorldFocusCaseStudy() {
 
   const metrics = [
     { label: 'Articles Digitized', value: '2000+', icon: <BookOpen size={24} /> },
-    { label: 'Monthly Organic Visitors', value: '50K+', icon: <Users size={24} /> },
-    { label: 'Google Scholar Indexed', value: '8K+', icon: <Award size={24} /> },
-    { label: 'Languages Supported', value: '2 (EN/HI)', icon: <Globe size={24} /> },
-    { label: 'Micropayment Revenue', value: '+₹8L/yr', icon: <TrendingUp size={24} /> },
-    { label: 'Search Speed', value: 'sub-100ms', icon: <Zap size={24} /> },
+    { label: 'Time Period Covered', value: '1980–2006', icon: <Users size={24} /> },
+    { label: 'Languages Indexed', value: '2 (EN/HI)', icon: <Globe size={24} /> },
+    { label: 'Full-Text Search Speed', value: 'sub-100ms', icon: <Zap size={24} /> },
+    { label: 'Zero-Error Schema', value: 'ScholarlyArticle', icon: <Award size={24} /> },
+    { label: 'Author Indexing', value: 'Multi-Index', icon: <TrendingUp size={24} /> },
   ]
 
   return (
@@ -26,7 +26,7 @@ export default function WorldFocusCaseStudy() {
             World Focus: Digital Transformation of a 26-Year Archive
           </h1>
           <p className="text-xl text-slate-300 mb-4">
-            Digitized 2000+ articles spanning 1980–2006. Built bilingual (English/Hindi) publishing platform with author indexing, ScholarlyArticle schema, full-text search, and micropayment monetization. Result: 50K+ monthly organic visitors, 8K+ articles in Google Scholar, and ₹8L+ annual revenue.
+            Digitized 2000+ articles spanning 1980–2006. Built bilingual (English/Hindi) publishing platform with multi-index author cataloging, ScholarlyArticle schema, and full-text search retrieval in sub-100ms. Engineered for research discoverability and long-term archive preservation.
           </p>
           <p className="text-sm text-slate-400">
             <strong>Client:</strong> World Focus Foundation | <strong>Timeline:</strong> 12 weeks (scanning + digitization + platform launch) | <strong>Service:</strong> Archive Digitization, Bilingual Publishing, SEO, Monetization
@@ -232,16 +232,16 @@ export default function WorldFocusCaseStudy() {
           </div>
 
           <div className="bg-slate-900 border-l-4 border-emerald-500 p-6 rounded-lg">
-            <h3 className="text-lg font-bold text-white mb-2">Month 4–6: Traction & Revenue</h3>
+            <h3 className="text-lg font-bold text-white mb-2">Month 4–6: Traction & Discovery</h3>
             <p className="text-slate-400">
-              Google Scholar indexing peaks (8K+ articles). Organic traffic: 20K–30K monthly visitors. Micropayment revenue: ₹1–2L/month.
+              Google Scholar indexing scales toward target coverage. Full-text search indexing complete. Platform receives submissions from partner institutions and researchers.
             </p>
           </div>
 
           <div className="bg-slate-900 border-l-4 border-emerald-500 p-6 rounded-lg">
-            <h3 className="text-lg font-bold text-white mb-2">Month 6–12: Stability & Growth</h3>
+            <h3 className="text-lg font-bold text-white mb-2">Month 6–12: Stability & Operations</h3>
             <p className="text-slate-400">
-              Organic traffic stabilizes at 50K+/month. Institutional subscriptions from 200+ universities. Total annual revenue: ₹8L+.
+              Platform operates at stable state with ongoing submissions, metadata updates, and institutional researcher engagement. Archive achieves primary goal: permanent digital preservation and scholarly accessibility.
             </p>
           </div>
         </div>
@@ -255,53 +255,53 @@ export default function WorldFocusCaseStudy() {
 
         <div className="max-w-3xl mx-auto space-y-10">
           <div>
-            <h3 className="text-xl font-bold text-emerald-500 mb-4">Organic Traffic Growth</h3>
+            <h3 className="text-xl font-bold text-emerald-500 mb-4">Platform Architecture & Performance</h3>
             <ul className="space-y-3 text-slate-400">
-              <li>• <strong>Week 10 (Launch):</strong> 100–200 visitors/day (1K–2K/month)</li>
-              <li>• <strong>Week 16:</strong> 500–800 visitors/day (5K–10K/month) as Google Scholar indexing begins</li>
-              <li>• <strong>Month 4:</strong> 1K–1.5K visitors/day (20K–30K/month)</li>
-              <li>• <strong>Month 6+:</strong> 1.5K–2K visitors/day (50K+ monthly, stabilized)</li>
+              <li>• <strong>Full-Text Search:</strong> Elasticsearch indexing across 2000 bilingual articles</li>
+              <li>• <strong>Query Response Time:</strong> sub-100ms for multi-faceted searches (by author, date, topic, language, region)</li>
+              <li>• <strong>Article Landing Pages:</strong> 2000+ unique pages optimized for social sharing and search engine crawling</li>
+              <li>• <strong>Page Load Performance:</strong> under 1.5s on mobile 3G networks</li>
+              <li>• <strong>Lighthouse Scores:</strong> 92+ across all article pages</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-emerald-500 mb-4">Google Scholar Adoption</h3>
+            <h3 className="text-xl font-bold text-emerald-500 mb-4">Schema & Metadata Implementation</h3>
             <ul className="space-y-3 text-slate-400">
-              <li>• <strong>Week 10 (Launch):</strong> 0 articles indexed</li>
-              <li>• <strong>Week 16:</strong> 3K–4K articles indexed (~50% of collection)</li>
-              <li>• <strong>Month 3:</strong> 6K–7K articles indexed (~85%)</li>
-              <li>• <strong>Month 4+:</strong> 8K+ articles indexed (~100% of target collection)</li>
-              <li>• <strong>Scholar Rankings:</strong> 100+ articles on Page 1 of Google Scholar for author/topic searches</li>
+              <li>• <strong>ScholarlyArticle Schema:</strong> Zero-error JSON-LD on all 2000 articles</li>
+              <li>• <strong>Author Authority Records:</strong> 500+ unique authors with disambiguation and expertise profiles</li>
+              <li>• <strong>Multi-Language Support:</strong> hreflang tags connecting English and Hindi variants</li>
+              <li>• <strong>Crawlability:</strong> Complete bilingual indexing via Google Scholar submission</li>
+              <li>• <strong>Article-Level Metadata:</strong> Title, abstract, author, date, keywords in both languages</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-emerald-500 mb-4">Micropayment & Subscription Revenue</h3>
+            <h3 className="text-xl font-bold text-emerald-500 mb-4">Bilingual Publishing Architecture</h3>
             <ul className="space-y-3 text-slate-400">
-              <li>• <strong>Article Downloads:</strong> 5K+ PDF downloads/month @ ₹10–50/article = ₹1–2.5L/month</li>
-              <li>• <strong>Freemium Model:</strong> Abstract preview free; full-text download charged</li>
-              <li>• <strong>Institutional Subscriptions:</strong> 200+ universities/research centers @ ₹5K–20K/year = ₹1–4L/month</li>
-              <li>• <strong>Total Monthly Revenue:</strong> ₹2.5–6.5L (average: ₹4L)</li>
-              <li>• <strong>Annual Revenue:</strong> ₹30–78L (conservative: ₹30L; achievable: ₹48–60L with growth)</li>
+              <li>• <strong>URL Structure:</strong> Separate /en/ and /hi/ URL trees for language-specific indexing</li>
+              <li>• <strong>Elasticsearch Indexes:</strong> Independent indexes per language for accurate search results</li>
+              <li>• <strong>Author Pages:</strong> Bilingual author profiles with article counts and expertise areas</li>
+              <li>• <strong>Multi-Language Search:</strong> Separate faceted search interfaces for English and Hindi users</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-emerald-500 mb-4">Traffic by Source (Month 6+, stabilized)</h3>
+            <h3 className="text-xl font-bold text-emerald-500 mb-4">Indexing & Discoverability</h3>
             <ul className="space-y-3 text-slate-400">
-              <li>• <strong>Google Scholar:</strong> 35–40% (organic, highly qualified academic traffic)</li>
-              <li>• <strong>Google Search:</strong> 20–25% (branded searches + author names)</li>
-              <li>• <strong>Academic Aggregators:</strong> 10–15% (SSRN, ResearchGate, academia.edu)</li>
-              <li>• <strong>Direct & Referral:</strong> 15–20% (institutional links, media mentions, researcher networks)</li>
-              <li>• <strong>Social:</strong> 5–10% (Twitter, Facebook shares of individual articles)</li>
+              <li>• <strong>Google Scholar Submission:</strong> All 2000 articles submitted with article-level landing pages</li>
+              <li>• <strong>Academic Aggregator Integration:</strong> SSRN, ResearchGate, academia.edu directory listings</li>
+              <li>• <strong>Author Discovery:</strong> 500+ authors indexed as entities in search results</li>
+              <li>• <strong>Topic Clustering:</strong> Multi-faceted indexing by date, topic, geographic region, and subject</li>
+              <li>• <strong>Citation Potential:</strong> Structured data enables scholarly citation and aggregation</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-emerald-500 mb-4">Search Performance</h3>
+            <h3 className="text-xl font-bold text-emerald-500 mb-4">Search Performance Metrics</h3>
             <ul className="space-y-3 text-slate-400">
-              <li>• <strong>Full-Text Search:</strong> sub-100ms for queries across 2000 bilingual articles</li>
-              <li>• <strong>Page Load Time:</strong> under 1.5s for article pages (95% on mobile 3G)</li>
+              <li>• <strong>Query Response Time:</strong> sub-100ms for multi-faceted searches</li>
+              <li>• <strong>Page Load Time:</strong> under 1.5s for all article landing pages (95% on mobile 3G)</li>
               <li>• <strong>Lighthouse Score:</strong> 92+ across all article pages</li>
               <li>• <strong>Search Facets:</strong> Author, date, topic, language, region—all returning results in sub-100ms</li>
             </ul>

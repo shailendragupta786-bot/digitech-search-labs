@@ -57,9 +57,9 @@ export default function About() {
             </div>
 
             <div className="border-l-4 border-emerald-500 pl-6">
-              <h3 className="text-2xl font-bold text-white mb-4">2023–2024: Digitech Search Labs Launched</h3>
+              <h3 className="text-2xl font-bold text-white mb-4">2026: Digitech Search Labs Launched</h3>
               <p className="text-slate-300 mb-4">
-                We spun out <strong>Digitech Search Labs</strong> as a specialized unit focused on:
+                Building on 1997–2021 Digitech Computers legacy in Delhi-NCR, we launch <strong>Digitech Search Labs</strong> as a specialized unit focused on:
               </p>
               <ul className="space-y-2 text-slate-400">
                 <li>• Medical Clinic SEO & Google Maps 3-Pack dominance</li>

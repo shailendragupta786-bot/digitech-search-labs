@@ -269,14 +269,16 @@ export default function ArchiveDigitizationSEO() {
           </p>
 
           <div className="bg-slate-800 border border-slate-700 rounded-lg p-6">
-            <h3 className="text-lg font-bold text-emerald-500 mb-4">Results (6 months post-launch)</h3>
+            <h3 className="text-lg font-bold text-emerald-500 mb-4">Engineering Outcomes</h3>
             <ul className="space-y-2 text-slate-400">
-              <li>• 50K+ organic monthly visitors from Google Scholar, semantic search, and direct</li>
-              <li>• 8K+ indexed articles in Google Scholar with citations</li>
-              <li>• 15K+ PDF downloads and 5K+ article micropayments (₹10–₹50 per article)</li>
-              <li>• 200+ institutional subscriptions (universities, research centers)</li>
-              <li>• Page 1 rankings for 50+ author name searches and topic keywords</li>
-              <li>• 95%+ article preservation (future-proof digital format)</li>
+              <li>• 2000+ articles digitized and indexed (1980–2006 coverage)</li>
+              <li>• Bilingual (English/Hindi) architecture with separate language indexes</li>
+              <li>• ScholarlyArticle schema on all 2000 articles with zero validation errors</li>
+              <li>• Full-text search retrieval in sub-100ms across bilingual corpus</li>
+              <li>• 500+ author authority records with disambiguation and expertise profiles</li>
+              <li>• Multi-index cataloging (author, date, topic, geographic region, language)</li>
+              <li>• Article-level landing pages optimized for research discoverability</li>
+              <li>• Permanent digital preservation in future-proof format</li>
             </ul>
           </div>
         </div>
