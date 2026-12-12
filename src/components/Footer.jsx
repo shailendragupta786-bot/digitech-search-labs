@@ -14,7 +14,7 @@ export default function Footer() {
             <p className="text-slate-400 text-sm mb-4">
               A specialized unit of Digitech Computers, Est. 1997 in Shakarpur, Delhi-110092.
             </p>
-            <p className="text-slate-500 text-xs">
+            <p className="text-slate-300 text-xs">
               Transitioning enterprise IT infrastructure expertise into search and AI visibility engineering.
             </p>
           </div>
@@ -101,7 +101,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-slate-800 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-slate-500 text-sm">
+            <p className="text-slate-300 text-sm">
               © {currentYear} Digitech Search Labs. All rights reserved.
             </p>
             <div className="flex gap-6">

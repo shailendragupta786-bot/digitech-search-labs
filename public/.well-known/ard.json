@@ -1,24 +1,31 @@
 {
+  "$schema": "https://ard.org/schema/v1/manifest.json",
   "version": "1.0.0",
   "name": "Digitech Search Labs",
   "description": "Technical SEO, Google Maps 3-Pack Domination, Archive Digitization, and Generative Engine Optimization (GEO) Engineering Agency in Delhi-NCR.",
   "url": "https://digitechsearchlabs.com",
   "entries": [
     {
-      "id": "llms-txt",
-      "name": "LLMs.txt Agent Guide",
+      "identifier": "llms-txt",
+      "displayName": "LLMs.txt Agent Guide",
       "description": "Structured Markdown overview of Digitech Search Labs services, case studies, and contact endpoints for AI agents.",
-      "type": "llms-txt",
       "url": "https://digitechsearchlabs.com/llms.txt",
-      "mediaType": "text/markdown"
+      "mediaType": "text/markdown",
+      "representativeQueries": [
+        "Digitech Search Labs services and technical SEO capabilities",
+        "Medical clinic SEO and Google Maps 3-Pack agency in Delhi NCR",
+        "Institutional archive digitization and generative engine optimization"
+      ]
     },
     {
-      "id": "sitemap",
-      "name": "XML Sitemap",
+      "identifier": "sitemap",
+      "displayName": "XML Sitemap",
       "description": "Canonical XML sitemap covering all service verticals, case studies, and company pages.",
-      "type": "sitemap",
       "url": "https://digitechsearchlabs.com/sitemap.xml",
-      "mediaType": "application/xml"
+      "mediaType": "application/xml",
+      "representativeQueries": [
+        "All URLs and pages on digitechsearchlabs.com"
+      ]
     }
   ]
 }

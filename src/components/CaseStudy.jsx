@@ -20,7 +20,7 @@ export default function CaseStudy() {
           {/* Challenge */}
           <div>
             <h4 className="font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-slate-500">01</span> The Challenge
+              <span className="text-slate-300">01</span> The Challenge
             </h4>
             <ul className="space-y-3 text-slate-300 text-sm">
               <li className="flex gap-2">

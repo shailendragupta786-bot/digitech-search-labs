@@ -50,7 +50,7 @@ export default function EngineeringAdvantage() {
           <div className="space-y-4">
             {comparison.map((item) => (
               <div key={item.category} className="flex gap-3 items-start">
-                <X className="text-slate-500 flex-shrink-0 mt-1" size={20} />
+                <X className="text-slate-300 flex-shrink-0 mt-1" size={20} />
                 <div>
                   <p className="font-semibold text-slate-300">{item.category}</p>
                   <p className="text-slate-400 text-sm">{item.typical}</p>
