@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "name": "Digitech Search Labs",
+  "description": "Technical SEO, Google Maps 3-Pack Domination, Archive Digitization, and Generative Engine Optimization (GEO) Engineering Agency in Delhi-NCR.",
+  "url": "https://digitechsearchlabs.com",
+  "contact": {
+    "email": "contact@digitechsearchlabs.com",
+    "telephone": "+91-8368889293"
+  },
+  "resources": [
+    {
+      "name": "llms.txt",
+      "type": "llms-txt",
+      "url": "https://digitechsearchlabs.com/llms.txt"
+    },
+    {
+      "name": "Sitemap",
+      "type": "sitemap",
+      "url": "https://digitechsearchlabs.com/sitemap.xml"
+    }
+  ]
+}
