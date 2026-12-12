@@ -6,9 +6,10 @@
   "url": "https://digitechsearchlabs.com",
   "entries": [
     {
-      "identifier": "llms-txt",
+      "identifier": "urn:air:digitechsearchlabs:llms-txt:doc",
       "displayName": "LLMs.txt Agent Guide",
       "description": "Structured Markdown overview of Digitech Search Labs services, case studies, and contact endpoints for AI agents.",
+      "type": "doc",
       "url": "https://digitechsearchlabs.com/llms.txt",
       "mediaType": "text/markdown",
       "representativeQueries": [
@@ -18,13 +19,15 @@
       ]
     },
     {
-      "identifier": "sitemap",
+      "identifier": "urn:air:digitechsearchlabs:sitemap:doc",
       "displayName": "XML Sitemap",
       "description": "Canonical XML sitemap covering all service verticals, case studies, and company pages.",
+      "type": "doc",
       "url": "https://digitechsearchlabs.com/sitemap.xml",
       "mediaType": "application/xml",
       "representativeQueries": [
-        "All URLs and pages on digitechsearchlabs.com"
+        "All URLs and pages on digitechsearchlabs.com",
+        "Service pages and case studies sitemap for Digitech Search Labs"
       ]
     }
   ]
