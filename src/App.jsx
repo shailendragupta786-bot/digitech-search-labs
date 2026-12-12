@@ -12,6 +12,7 @@ import GenerativeEngineOptimization from './pages/services/GenerativeEngineOptim
 import GuptaClinicCaseStudy from './pages/case-studies/GuptaClinicCaseStudy'
 import WorldFocusCaseStudy from './pages/case-studies/WorldFocusCaseStudy'
 import About from './pages/About'
+import DelhiNcrMedicalSeoGuide2026 from './pages/guides/DelhiNcrMedicalSeoGuide2026';
 
 export default function App() {
   return (
