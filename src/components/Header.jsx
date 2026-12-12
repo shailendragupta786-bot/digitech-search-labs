@@ -25,7 +25,7 @@ export default function Header() {
           </picture>
           <div className="flex flex-col">
             <h1 className="text-lg md:text-xl font-bold text-white">DIGITECH SEARCH LABS</h1>
-            <p className="text-xs text-slate-300">A Specialized Unit of Digitech Computers (Est. 1997)</p>
+            <p className="text-xs text-slate-400">A Specialized Unit of Digitech Computers (Est. 1997)</p>
           </div>
         </Link>
 
@@ -96,8 +96,6 @@ export default function Header() {
         {/* Mobile Menu Toggle */}
         <button
           className="md:hidden text-white"
-          aria-label="Toggle navigation menu"
-          aria-expanded={isOpen}
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -121,28 +119,28 @@ export default function Header() {
                 <div className="pl-4 py-2 space-y-1">
                   <Link
                     to="/services/medical-clinic-seo"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     Medical Clinic SEO
                   </Link>
                   <Link
                     to="/services/google-maps-3-pack-seo"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     Google Maps 3-Pack
                   </Link>
                   <Link
                     to="/services/archive-digitization-publishing-seo"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     Archive Digitization
                   </Link>
                   <Link
                     to="/services/generative-engine-optimization"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     Generative Engine Opt.
@@ -164,14 +162,14 @@ export default function Header() {
                 <div className="pl-4 py-2 space-y-1">
                   <Link
                     to="/case-studies/gupta-homeopathic-skin-clinic"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     Gupta Clinic 3-Pack
                   </Link>
                   <Link
                     to="/case-studies/world-focus-archive-modernization"
-                    className="block text-slate-300 hover:text-emerald-500 text-sm py-1"
+                    className="block text-slate-400 hover:text-emerald-500 text-sm py-1"
                     onClick={() => setIsOpen(false)}
                   >
                     World Focus Archive
