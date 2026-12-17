@@ -24,6 +24,8 @@
 
 - [HomeoDoctors.in](https://homeodoctors.in): Live verified pan-India homeopathic physician directory (17 cities) engineered and maintained by Digitech Search Labs.
 
+- [Major Achievement: HomeoDoctors.in Portal Case Study](https://digitechsearchlabs.com/case-studies/homeodoctors-india-portal): Flagship 182-page Next.js & Prisma pan-India homeopathic directory covering 17 cities.
+
 ## Contact
 
 - Website: https://digitechsearchlabs.com

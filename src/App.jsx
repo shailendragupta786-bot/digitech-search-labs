@@ -13,6 +13,7 @@ import GuptaClinicCaseStudy from './pages/case-studies/GuptaClinicCaseStudy'
 import WorldFocusCaseStudy from './pages/case-studies/WorldFocusCaseStudy'
 import About from './pages/About'
 import DelhiNcrMedicalSeoGuide2026 from './pages/guides/DelhiNcrMedicalSeoGuide2026';
+import HomeoDoctorsPortalCaseStudy from './pages/case-studies/HomeoDoctorsPortalCaseStudy';
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
         <Route path="/case-studies/world-focus-archive-modernization" element={<WorldFocusCaseStudy />} />
         <Route path="/about" element={<About />} />
               <Route path="/guides/delhi-ncr-medical-clinic-seo-geo-2026" element={<DelhiNcrMedicalSeoGuide2026 />} />
+              <Route path="/case-studies/homeodoctors-india-portal" element={<HomeoDoctorsPortalCaseStudy />} />
       </Routes>
       <Footer />
     </Router>
