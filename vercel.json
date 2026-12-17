@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/guides/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/case-studies/:path*",
+      "destination": "/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html",
       "has": [
